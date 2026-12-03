@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DreamHome helps you discover beautiful properties and find your dream home.">
+    <title>DreamHome | Find Your Dream Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="#home" class="logo">Dream<span>Home.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact" class="nav-button">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-overlay">
+                <div class="hero-content container">
+                    <span class="eyebrow">FIND YOUR PLACE IN THE WORLD</span>
+                    <h1>Find Your Dream<br>Home Today</h1>
+                    <p>
+                        Discover beautiful properties, explore amazing locations
+                        and find a home that perfectly matches your lifestyle.
+                    </p>
+                    <a href="#properties" class="btn">Explore Properties ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROPERTY SEARCH -->
+        <section class="search-section container">
+            <form class="search-form" action="#properties">
+                <div class="search-field">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="Enter city or area">
+                </div>
+
+                <div class="search-field">
+                    <label for="price">Price Range</label>
+                    <select id="price">
+                        <option value="">Any Price</option>
+                        <option>Under ₹50 Lakh</option>
+                        <option>₹50 Lakh - ₹1 Crore</option>
+                        <option>₹1 Crore - ₹2 Crore</option>
+                        <option>Above ₹2 Crore</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+                    <label for="bedrooms">Bedrooms</label>
+                    <select id="bedrooms">
+                        <option value="">Any</option>
+                        <option>1 Bedroom</option>
+                        <option>2 Bedrooms</option>
+                        <option>3 Bedrooms</option>
+                        <option>4+ Bedrooms</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+                    <label for="type">Property Type</label>
+                    <select id="type">
+                        <option value="">All Types</option>
+                        <option>Apartment</option>
+                        <option>Villa</option>
+                        <option>House</option>
+                        <option>Commercial</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </section>
+
+        <!-- PROPERTIES -->
+        <section class="properties section-padding" id="properties">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">OUR COLLECTION</span>
+                        <h2>Latest Properties</h2>
+                        <p>Explore our handpicked properties just for you.</p>
+                    </div>
+                    <a href="#contact" class="text-link">View All Properties ↗</a>
+                </div>
+
+                <div class="property-grid">
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" alt="Modern luxury house with landscaped garden">
+                            <span class="property-tag">For Sale</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Luxury Villa</span>
+                            <h3>Modern Luxury Villa</h3>
+                            <p class="location">📍 Golf Course Road, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 4 Beds</span>
+                                <span>🛁 3 Baths</span>
+                                <span>📐 2400 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹2.50 Crore</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Contemporary apartment with stylish interiors">
+                            <span class="property-tag">For Sale</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Apartment</span>
+                            <h3>Premium City Apartment</h3>
+                            <p class="location">📍 Sector 56, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 3 Beds</span>
+                                <span>🛁 2 Baths</span>
+                                <span>📐 1800 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹95 Lakh</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800" alt="Beautiful independent family house">
+                            <span class="property-tag">For Sale</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Independent House</span>
+                            <h3>Elegant Family House</h3>
+                            <p class="location">📍 Sohna Road, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 3 Beds</span>
+                                <span>🛁 3 Baths</span>
+                                <span>📐 2100 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹1.40 Crore</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800" alt="Beautiful modern house interior">
+                            <span class="property-tag rent-tag">For Rent</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Luxury Apartment</span>
+                            <h3>Elegant Living Space</h3>
+                            <p class="location">📍 DLF Phase 3, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 2 Beds</span>
+                                <span>🛁 2 Baths</span>
+                                <span>📐 1400 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹35,000 / Month</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800" alt="Modern premium home with open living area">
+                            <span class="property-tag">For Sale</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Premium Home</span>
+                            <h3>Contemporary Dream Home</h3>
+                            <p class="location">📍 Sector 65, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 4 Beds</span>
+                                <span>🛁 4 Baths</span>
+                                <span>📐 2800 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹3.10 Crore</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="Modern minimalist residential property">
+                            <span class="property-tag">For Sale</span>
+                        </div>
+                        <div class="property-info">
+                            <span class="property-type">Designer Home</span>
+                            <h3>Minimalist Modern House</h3>
+                            <p class="location">📍 New Gurgaon, Gurugram</p>
+                            <div class="property-details">
+                                <span>🛏 3 Beds</span>
+                                <span>🛁 3 Baths</span>
+                                <span>📐 2000 Sq.ft</span>
+                            </div>
+                            <div class="property-bottom">
+                                <strong>₹1.75 Crore</strong>
+                                <a href="#contact">Details ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENTS -->
+        <section class="agents section-padding" id="agents">
+            <div class="container">
+                <div class="section-heading centered">
+                    <div>
+                        <span class="eyebrow">MEET OUR TEAM</span>
+                        <h2>Featured Agents</h2>
+                        <p>Our experienced professionals are here to help you.</p>
+                    </div>
+                </div>
+
+                <div class="agent-grid">
+
+                    <article class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="Portrait of real estate agent John Carter">
+                        <h3>John Carter</h3>
+                        <span>Senior Real Estate Agent</span>
+                        <p>10+ years of experience in luxury properties.</p>
+                        <a href="#contact">Contact Agent ↗</a>
+                    </article>
+
+                    <article class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="Portrait of real estate agent Emily Smith">
+                        <h3>Emily Smith</h3>
+                        <span>Property Specialist</span>
+                        <p>Expert in family homes and modern apartments.</p>
+                        <a href="#contact">Contact Agent ↗</a>
+                    </article>
+
+                    <article class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Portrait of real estate agent Michael Lee">
+                        <h3>Michael Lee</h3>
+                        <span>Commercial Expert</span>
+                        <p>Specialist in commercial and investment properties.</p>
+                        <a href="#contact">Contact Agent ↗</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="why-us section-padding" id="about">
+            <div class="container">
+                <div class="section-heading centered">
+                    <div>
+                        <span class="eyebrow">WHY DREAMHOME</span>
+                        <h2>Why Choose Us?</h2>
+                        <p>Making your property journey simple and stress-free.</p>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h3>Trusted Experts</h3>
+                        <p>Our experienced agents help you make confident property decisions.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3>24/7 Support</h3>
+                        <p>We are always available to answer your property-related questions.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🏡</div>
+                        <h3>Wide Selection</h3>
+                        <p>Explore a wide range of homes, apartments and commercial properties.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>Best Deals</h3>
+                        <p>Discover properties that match your lifestyle and budget.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="statistics">
+            <div class="container stats-grid">
+                <div>
+                    <h2>1,200+</h2>
+                    <p>Properties Sold</p>
+                </div>
+                <div>
+                    <h2>850+</h2>
+                    <p>Happy Clients</p>
+                </div>
+                <div>
+                    <h2>15+</h2>
+                    <p>Years Experience</p>
+                </div>
+                <div>
+                    <h2>30+</h2>
+                    <p>Expert Agents</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG -->
+        <section class="blog section-padding" id="blog">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">OUR JOURNAL</span>
+                        <h2>Latest Blog Posts</h2>
+                        <p>Tips and insights to help you make smarter property decisions.</p>
+                    </div>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=700" alt="Beautiful home interior">
+                        <div class="blog-content">
+                            <span>PROPERTY TIPS · 12 NOV 2026</span>
+                            <h3>5 Things to Check Before Buying Your Dream Home</h3>
+                            <a href="#contact">Read More ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Modern living room design">
+                        <div class="blog-content">
+                            <span>HOME DESIGN · 18 NOV 2026</span>
+                            <h3>Simple Ideas to Make Your Home Look Beautiful</h3>
+                            <a href="#contact">Read More ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700" alt="Modern luxury residential property">
+                        <div class="blog-content">
+                            <span>REAL ESTATE · 25 NOV 2026</span>
+                            <h3>Why Investing in Real Estate Can Be a Smart Choice</h3>
+                            <a href="#contact">Read More ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="eyebrow">GET IN TOUCH</span>
+                    <h2>Let's Find Your<br>Perfect Home.</h2>
+                    <p>Have questions about a property? Send us a message and our team will contact you.</p>
+                    <p>📍 Gurugram, Haryana, India</p>
+                    <p>✉ info@dreamhome.com</p>
+                    <p>☎ +91 98765 43210</p>
+                </div>
+
+                <form class="contact-form" action="#" method="get">
+                    <h3>Send Us an Inquiry</h3>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us what property you are looking for..." required></textarea>
+
+                    <button type="submit" class="btn submit-btn">Submit Inquiry ↗</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+                <a href="#home" class="logo footer-logo">Dream<span>Home.</span></a>
+                <p>Helping you find a place where beautiful memories begin. Your dream home is just one step away.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#agents">Our Agents</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="#properties">Buy Property</a></li>
+                    <li><a href="#properties">Rent Property</a></li>
+                    <li><a href="#contact">Property Consultation</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/3eensum?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" aria-label="Instagram">IG</a>
+                    <a href="https://www.facebook.com/shivam.undefined" aria-label="Facebook">FB</a>
+                    <a href="https://www.linkedin.com/in/shivam-undefined-a318a1438" aria-label="LinkedIn">IN</a>
+                </div>
+                <p>Gurugram, Haryana, India</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 DreamHome. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
